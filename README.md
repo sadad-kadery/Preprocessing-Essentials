@@ -1,3 +1,4 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 # Preprocessing Essentials: Encoding, Scaling & Distances
 
 A comprehensive Machine Learning preprocessing project demonstrating feature encoding, scaling techniques, and distance metric analysis using scikit-learn's `ColumnTransformer`.
